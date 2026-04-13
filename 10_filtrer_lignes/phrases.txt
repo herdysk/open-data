@@ -1,0 +1,4 @@
+Python est facile à apprendre.
+Java est aussi populaire.
+J'aime programmer en Python.
+Le HTML sert pour les pages web.

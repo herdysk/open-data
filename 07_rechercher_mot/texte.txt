@@ -1,0 +1,3 @@
+Python est un langage.
+Python permet de lire des fichiers.
+Apprendre Python demande de la pratique.

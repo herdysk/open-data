@@ -1,0 +1,3 @@
+Python est simple.
+Python est puissant.
+Les fichiers sont très utiles.

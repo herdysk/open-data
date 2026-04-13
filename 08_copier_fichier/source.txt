@@ -1,0 +1,2 @@
+Ceci est le contenu du fichier source.
+Il sera copié dans un autre fichier.

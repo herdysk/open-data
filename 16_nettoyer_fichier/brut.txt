@@ -1,0 +1,8 @@
+ Bonjour tout le monde    
+
+Python est très utile.
+
+
+   Apprendre Python demande de la pratique.    
+
+Les fichiers permettent de sauvegarder des données.
